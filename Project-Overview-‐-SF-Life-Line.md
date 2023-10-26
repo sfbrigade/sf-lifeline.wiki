@@ -1,7 +1,34 @@
 ### Team
 
 
-Name | Role | What you hope to get out of your time with the project
+##  Name | Role | What you hope to get out of your time with the project
+
+### Engineer
+
+**Sammy** - Engineering/Development
+<br>More experience with real world projects
+
+**Victor** - Software Engineering 
+<br>Create positive impact using my technical skills
+
+**Drew D** - Engineering
+<br>I've been working in my current role for about 5 years now, and I'm currently looking for opportunities to grow as a developer. I also want to work on a project that can have a positive influence on my community.
+
+
+
+### Design & research
+
+**Bai** - UX research & design
+<br>I am an end-to-end designer who can conduct research and design. I want to work on fun and meaningful projects, and keep learning together with everyone, gaining new perspectives.
+
+**Erika** - UX Research
+<br>I’m hoping to get switch into the research space from Product Design and get some experience as a researcher.
+
+**Lucy Ye** - UX product designer
+<br>I wish to work on this app to improve my UX and product thinking skills and learn how to design for health care field
+
+**James Davis** - Design
+<br>Hoping to work on researching the current product and creating the digital version. I hope to be involved in early wire framing and exploration as well as the final iterations and design systems.
 
 ### Background on the project
 
