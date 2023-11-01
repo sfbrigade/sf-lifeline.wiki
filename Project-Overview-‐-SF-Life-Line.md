@@ -32,7 +32,14 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 **James Davis** - Design
 <br>Hoping to work on researching the current product and creating the digital version. I hope to be involved in early wire framing and exploration as well as the final iterations and design systems.
 
-### Background on the project
+## Background on the project
 
+<br>
+<br>
+
+## Secondary research
+
+<br>
+<br>
 
 
