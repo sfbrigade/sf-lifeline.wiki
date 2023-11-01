@@ -15,7 +15,9 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 **Drew D** - Engineering
 <br>I've been working in my current role for about 5 years now, and I'm currently looking for opportunities to grow as a developer. I also want to work on a project that can have a positive influence on my community.
 
-<br>
+**Carmen V** - Engineering
+<br>Get experience in software engineering projects to add to resume.
+
 <br>
 
 ### Design & research
