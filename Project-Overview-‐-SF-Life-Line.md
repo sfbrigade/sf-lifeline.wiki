@@ -41,6 +41,13 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 
 ## Secondary research
 
+(high-level)
+<br>SF Life Line was inspired by "Vial of life": https://www.vialoflife.com/
+<br>Similar service: https://www.myihr.com/ with https://www.americanmedical-id.com/
+<br>Similar idea of using QR codes: https://www.medicalert.org/news/medicalert-foundation-uses-qr-code-technologyimprove-access-personal-health-records/
+<br>Apple Health medical id: https://support.apple.com/en-us/HT207021
+<br>Google health one: https://play.google.com/store/apps/details?id=com.google.android.apps.safetyhub&hl=en_US&gl=US
+<br>Samsung health one: https://www.samsung.com/us/support/answer/ANS00050849/
 <br>
 <br>
 
