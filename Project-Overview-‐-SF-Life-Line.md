@@ -41,7 +41,8 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 
 ## Secondary research
 
-(high-level)
+**(high-level)**
+<br>
 <br>SF Life Line was inspired by "Vial of life": https://www.vialoflife.com/
 <br>Similar service: https://www.myihr.com/ with https://www.americanmedical-id.com/
 <br>Similar idea of using QR codes: https://www.medicalert.org/news/medicalert-foundation-uses-qr-code-technologyimprove-access-personal-health-records/
