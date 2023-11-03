@@ -18,6 +18,9 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 **Carmen V** - Engineering
 <br>Get experience in software engineering projects to add to resume.
 
+**Francis L** - Software Engineering
+<br>Giving back to our local communities and perhaps to the larger field of EMS. 
+
 <br>
 
 ### Design & research
