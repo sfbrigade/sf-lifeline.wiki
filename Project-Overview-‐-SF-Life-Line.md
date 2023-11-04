@@ -6,6 +6,9 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 <br>
 ### Engineer
 
+**Francis L** - Software Engineering Lead
+<br>Giving back to our local communities and perhaps to the larger field of EMS. 
+
 **Sammy** - Engineering/Development
 <br>More experience with real world projects
 
@@ -18,14 +21,16 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 **Carmen V** - Engineering
 <br>Get experience in software engineering projects to add to resume.
 
-**Francis L** - Software Engineering
-<br>Giving back to our local communities and perhaps to the larger field of EMS. 
+
 
 <br>
 
-### Design & research
+### Design & Research
 
-**Bai** - UX research & design
+**Janice Tam** - Design & Research Lead
+<br>
+
+**Bai** - UX Research & Design
 <br>I am an end-to-end designer who can conduct research and design. I want to work on fun and meaningful projects, and keep learning together with everyone, gaining new perspectives.
 
 **Erika** - UX Research
@@ -44,7 +49,7 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 
 ## Secondary research
 
-**(high-level)**
+**(high-level - others are on Miro)**
 <br>
 <br>SF Life Line was inspired by "Vial of life": https://www.vialoflife.com/
 <br>Similar service: https://www.myihr.com/ & https://www.americanmedical-id.com/
