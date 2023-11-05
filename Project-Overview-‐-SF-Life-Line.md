@@ -42,6 +42,9 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 **James Davis** - Design
 <br>Hoping to work on researching the current product and creating the digital version. I hope to be involved in early wire framing and exploration as well as the final iterations and design systems.
 
+**Cory Ishii** - Design
+<br>Wishing to work on this app to provide & gain UX design & research experience. Learning to apply my healthcare experience with my additional skills aiding the target audience & providing insight.
+
 ## Background on the project
 
 <br>
