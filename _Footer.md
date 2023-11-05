@@ -1,2 +1,0 @@
-# Cory Ishii
-Designer & Researcher
