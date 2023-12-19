@@ -12,12 +12,21 @@
 ### The first problem is entering and retrieving the patient information
 ### The second problem is the SF Life Line's team prepping for the distribution day, that includes members establishing & maintaining a rapport with the patients, due to the lack of trust.
 
-### Here's a link to the SF Life Line's Overview for more info: [SF Life Line's Overview](https://www.youtube.com/watch?v=mpcZEcUN5u8)
-### Here's a link to the Mirror Board for more info: [SF Life Line overview](https://miro.com/app/board/uXjVNWp-STY=/)
+### Here's a link to the SF Life Line's Overview for more info: [SF Life Line's Overview (YouTube) ](https://www.youtube.com/watch?v=mpcZEcUN5u8)
+### Here's a link to the Mirror Board for more info: [SF Life Line  (Mirro Board) ](https://miro.com/app/board/uXjVNWp-STY=/)
 
 ## Scope
-### The project, as of now targets EMTs & Paramedics that treat a specific group of patients.
-### The project is not intended for the patients to use the app itself.
+### The app is designed primarily for SF First Responders
+### Based on last week's (12/13) meeting, the SF Life Line team identified four target audience groups
+
+### 1st target audience: -The SF Lifeline team leads. 
+      They create accounts for first responders, create and edit patient profiles, read the patient profile, translations.
+### 2nd target audience: The -SF Lifeline team support.
+      They create and edit patient profiles, read the patient profile, translation
+### 3rd target audience: SF's First responders.
+      Read the patient profile, translation, Reach out to the lifeline team
+### 4th target audience: Community Members.
+      Reach out to the lifeline team
 
 ## Goals
 ### Easy distribution of medical information
