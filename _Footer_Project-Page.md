@@ -14,6 +14,8 @@
 
 ### Here's a link to the SF Life Line's Overview for more info: [SF Life Line's Overview (YouTube) ](https://www.youtube.com/watch?v=mpcZEcUN5u8)
 ### Here's a link to the Mirror Board for more info: [SF Life Line  (Mirro Board) ](https://miro.com/app/board/uXjVNWp-STY=/)
+***
+
 
 ## Scope
 ### The app is designed primarily for SF First Responders
@@ -29,18 +31,17 @@
       Reach out to the lifeline team
 
 ## Goals
-### Easy distribution of medical information
-### Establishing rapport with patients
-### The EMTs & Paramedics need a faster, more digitized & streamlined way to access the information.
-### Since "Vial of Life" lives in a container in a patient's fridge, the main goal is to create personalized QR codes for each individual patient, when the EMT or Paramedic scans the code using the app, the patient's medical information will appear.
-### Have onboarding for the users
-### Have potential translation functions
+### Main Goal: Every 'call' (emergency) they receive from a perspective patient, the first responders (users) have access to the up-to-date patient info as quickly as possible.
+### Goal - SF Life line Team: To have a patient profile & its up-to-date info from their specific senior demographics living in SF
+### Secondary Goal: Increase the amount people (patients) who want to get this done, & streamline the process of retrieving the info
 
 ## Target Audience
-### Elderly Asian residents living in SF Chinatown.
+### Elderly residents living in SF Chinatown.
 ### They reside in low-income housing in the area.
-### Mostly are bilingual or trilingual. Mainly speak Cantonese, Chinese, Japanese, & other major Asian languages.
+### Monolingual. Primary languages are Cantonese/Mandarin, Russian, & Spanish, using SF LifeLine's Translation book
+### Translation Book Link via Slack Canvas: [Translation Book](https://sfbrigade.slack.com/canvas/C062GS238CQ)
 
 ## Success Metric
-### Members of SF Life Line participated in the organization's Distribution Day (Occurred on 11/28/2023)
-### Members got to experience what it's like to interact & collaborate with the target audience/market.
+### Almost 400 patient profiles will be created, with more on the way.
+### Those same profiles are providing easy access for first responders.
+### Of all SF first responders 'calls' (emergency/ies) from their patients, we can see 55% of the 1st responders accessing this app to get the patient information quickly
