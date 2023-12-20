@@ -21,9 +21,9 @@
 ### The app is designed primarily for SF First Responders
 ### Based on last week's (12/13) meeting, the SF Life Line team identified four target audience groups
 
-### 1st target audience: -The SF Lifeline team leads. 
+### 1st target audience: -The SF Life Line team leads. 
       They create accounts for first responders, create and edit patient profiles, read the patient profile, translations.
-### 2nd target audience: The -SF Lifeline team support.
+### 2nd target audience: The -SF Life Line team support.
       They create and edit patient profiles, read the patient profile, translation
 ### 3rd target audience: SF's First responders.
       Read the patient profile, translation, Reach out to the lifeline team
@@ -38,7 +38,7 @@
 ## Target Audience
 ### Elderly residents living in SF Chinatown.
 ### They reside in low-income housing in the area.
-### Monolingual. Primary languages are Cantonese/Mandarin, Russian, & Spanish, using SF LifeLine's Translation book
+### Monolingual. Primary languages are Cantonese/Mandarin, Russian, & Spanish, courtesy of SF Life Line's Translation book
 ### Translation Book Link via Slack Canvas: [Translation Book](https://sfbrigade.slack.com/canvas/C062GS238CQ)
 
 ## Success Metric
