@@ -28,8 +28,8 @@ The idea is when a first responder answer's a call, they are confident they'll b
 The app is designed primarily for SF First Responders  
 
 Based on last week's (12/13) meeting, the SF Life Line team identified four target audience groups
+
 #### 1st target audience: -The SF Life Line team admin. 
-#### 1st target audience: -The SF Life Line team staff. 
 > They create accounts for first responders, create and edit patient profiles, read the patient profile, translations.
 #### 2nd target audience: The -SF Life Line team volunteer.
 > They create and edit patient profiles, read the patient profile, translation
