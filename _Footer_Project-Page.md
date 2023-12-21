@@ -4,6 +4,7 @@
 SF Life Line is a new project at SF Life Line (Formerly Code for San Francisco). It was founded by two San Francisco's First Responders. When the first responders responded to an emergency (a 'call'), & showed up at a patient's house who were monolingual, low-income seniors, the EMT's were met with a language barrier. As a solution to the language barrier, the SF Life Line team created laminated placards containing each patient's vital medical info that currently resides in the patient's household.  
 
 The SF Life Line team has asked us to design a digital/mobile version of the laminated placard containing the patient's info.
+SF Life Line main website: [Main Website](https://www.sanfranciscolifeline.com/)
 
 ## Problem space
 **Main problem:**  
