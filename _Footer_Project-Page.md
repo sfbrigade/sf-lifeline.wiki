@@ -34,9 +34,9 @@ Based on last week's (12/13) meeting, the SF Life Line team identified four targ
 #### 2nd target audience: The -SF Life Line team volunteer.
 > They create and edit patient profiles, read the patient profile, translation
 #### 3rd target audience: SF's First responders.
-> Read the patient profile, translation, Reach out to the lifeline team
+> Read the patient profile, translation, Reach out to the lifeline team.
 #### 4th target audience: Community Members.
-> Reach out to the lifeline team
+> Reach out to the lifeline team.
 
 ## Goals
 **Main Goal:** 
