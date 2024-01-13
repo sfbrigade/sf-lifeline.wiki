@@ -21,6 +21,9 @@ __**Note: Name | Role | What you hope to get out of your time with the project**
 **Carmen V** - Engineering
 <br>Get experience in software engineering projects to add to resume.
 
+**Emil D** - Engineering
+<br>Collaborating with other engineers and getting hands on experience working on an impactful project.
+
 
 
 <br>
