@@ -9,11 +9,10 @@ The SF Life Line team has asked us to design a digital/mobile version of the lam
 
 ## Problem space
 **Main problem:**  
-Digitally capturing the patient's info & allowing the First Responders access to the information.  
 
-The idea is when a first responder answer's a call, they are confident they'll be able to receive up-to-date patient info as quick as possible
-
-**Additional problems:**  
+When a first responder answer's a call (when a patient requests medical assistance), they are confident they'll be able to receive up-to-date patient info as quick as possible.
+ 
+**How are we going to solve this problem:**
 * The first problem is entering and retrieving the patient information
 * The second problem is the SF Life Line's team prepping for the distribution day, that includes members establishing & maintaining a rapport with the patients, due to the lack of trust.
 
@@ -29,13 +28,13 @@ The app is designed primarily for SF First Responders
 
 Based on last week's (12/13) meeting, the SF Life Line team identified four target audience groups
 
-#### 1st target audience: -The SF Life Line team admin. 
+#### 1st user types: -The SF Life Line team admin. 
 > They create accounts for first responders, create and edit patient profiles, read the patient profile, translations.
-#### 2nd target audience: The -SF Life Line team volunteer.
+#### 2nd user types: The -SF Life Line team volunteer.
 > They create and edit patient profiles, read the patient profile, translation
-#### 3rd target audience: SF's First responders.
+#### 3rd user types: SF's First responders.
 > Read the patient profile, translation, Reach out to the lifeline team.
-#### 4th target audience: Community Members.
+#### 4th user types: Community Members.
 > Reach out to the lifeline team.
 
 ## Goals
@@ -47,13 +46,19 @@ To have a patient profile & its up-to-date info from their specific senior demog
 
 Secondary Goal: Increase the amount people (patients) who want to get this done, & streamline the process of retrieving the info
 
-## Target Audience
+## Patients
 * Elderly residents living in SF Chinatown.
 * They reside in low-income housing in the area.
 * Monolingual. Primary languages are Cantonese/Mandarin, Russian, & Spanish, courtesy of SF Life Line's Translation book
 * Translation Book Link via Slack Canvas: [Translation Book](https://sfbrigade.slack.com/canvas/C062GS238CQ)
 
-## Success Metric
-* Almost 400 patient profiles will be created, with more on the way.
-* Those same profiles are providing easy access for first responders.
-* Of all SF first responders 'calls' (emergency/ies) from their patients, we can see 55% of the 1st responders accessing this app to get the patient information quickly
+## Success Metrics
+* Have every resident patient members of SF Life Line.
+* Have every first responders members of of SF Life Line. 0
+* Have as many SF life Line members set up on the current system.
+* We want to track every time a member pulls up a profile on SF Life Line, & cross reference & compare them to the "calls" that the EMTs receive & respond to. 
+* We can pull how many times a profile is looked up, & by whom on the SF Life Line too
+* Save the information on the profile, who pulled it up, & the date the profile was pulled up.
+* Every person who doesn't speak English have a profile on SF Life Line containing up-to-date medical information.
+* Updates should occur quicker than every 2 years.
+
